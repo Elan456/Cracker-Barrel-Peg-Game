@@ -1,6 +1,10 @@
 # Cracker Barrel Peg Game Simulation
 
 A playable browser version of the classic 15-hole triangle peg game.
+I made this because I was struggling to find a way to win the game with the
+starting hole in the middle. 
+
+Play now: https://elan456.github.io/Cracker-Barrel-Peg-Game/
 
 ## Features
 
@@ -26,18 +30,6 @@ python3 -m http.server 8000
 ```
 
 Then open `http://localhost:8000`.
-
-## Deploy To GitHub Pages
-
-1. Push this project to a GitHub repository.
-2. In GitHub, open `Settings` -> `Pages`.
-3. Under **Build and deployment**:
-   - Set **Source** to `Deploy from a branch`.
-   - Choose branch `main` (or your default branch).
-   - Choose folder `/ (root)`.
-4. Save, then wait for GitHub Pages to publish.
-5. Your site will be available at:
-   - `https://<your-username>.github.io/<repo-name>/`
 
 ## File Overview
 
