@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cracker Barrel Peg Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Cracker Barrel Peg Game</h1>
+      <p class="subtitle">Jump pegs, clear the board, and use DFS Help Mode to chase a one-peg finish.</p>
+    </header>
+
+    <section class="controls" aria-label="Game controls">
+      <label for="start-hole-select">Starting empty hole</label>
+      <select id="start-hole-select"></select>
+      <button id="new-game" type="button">Start New Game</button>
+      <button id="restart-game" type="button">Restart</button>
+      <button id="undo-move" type="button">Undo</button>
+      <button id="play-hint" type="button">Play Hint Move</button>
+      <label class="help-toggle" for="help-mode">
+        <input id="help-mode" type="checkbox" />
+        Help Mode (DFS)
+      </label>
+    </section>
+
+    <section class="status" aria-live="polite">
+      <p id="status-text"></p>
+      <p id="result-text"></p>
+    </section>
+
+    <section class="board-wrap" aria-label="Peg board">
+      <div id="board" class="board"></div>
+    </section>
+
+    <section class="help-panel" aria-live="polite">
+      <h2>Help Output</h2>
+      <p id="help-summary"></p>
+      <ol id="help-path"></ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
